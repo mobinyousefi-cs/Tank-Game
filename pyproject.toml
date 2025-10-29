@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+===========================================================================
+Project: Tank Game in Python (Pygame)
+File: pyproject.toml
+Author: Mobin Yousefi (GitHub: github.com/mobinyousefi-cs)
+Created: 2025-10-29
+Updated: 2025-10-29
+License: MIT License (see LICENSE file for details)
+===========================================================================
+
+Build configuration for packaging and development tools.
+===========================================================================
+"""
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tank-game"
+version = "0.1.0"
+description = "A clean, testable, and extensible 2D tank artillery game built with Pygame."
+readme = "README.md"
+authors = [
+  { name = "Mobin Yousefi", email = "" }
+]
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+  "pygame>=2.5.2",
+]
+
+[project.urls]
+Homepage = "https://github.com/mobinyousefi-cs"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
